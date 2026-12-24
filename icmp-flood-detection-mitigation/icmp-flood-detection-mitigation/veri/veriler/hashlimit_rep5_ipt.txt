@@ -1,0 +1,4 @@
+Chain INPUT (policy ACCEPT 28214 packets, 91034067 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+       0        0 ACCEPT     icmp --  *      *       0.0.0.0/0            0.0.0.0/0            icmptype 8 limit: up to 10/sec burst 20 mode srcip
+       0        0 DROP       icmp --  *      *       0.0.0.0/0            0.0.0.0/0            icmptype 8

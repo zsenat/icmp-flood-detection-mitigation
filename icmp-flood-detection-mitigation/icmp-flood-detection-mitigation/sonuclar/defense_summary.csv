@@ -1,0 +1,16 @@
+condition,metric,n,mean,sd,median,ci95_low,ci95_high
+none,legit_loss_pct,5,0.0,0.0,0.0,0.0,0.0
+none,legit_rtt_avg,5,1.2514,0.2431,1.124,0.9496,1.5532
+none,drop_rate,0,,,,,
+none,cpu_mean,5,6.078,0.4817,5.97,5.4798,6.6762
+none,cpu_peak,5,38.682,11.8376,34.85,23.9837,53.3803
+global,legit_loss_pct,5,0.0,0.0,0.0,0.0,0.0
+global,legit_rtt_avg,5,1.2954,0.1618,1.328,1.0944,1.4964
+global,drop_rate,0,,,,,
+global,cpu_mean,5,6.108,1.0366,5.75,4.8209,7.3951
+global,cpu_peak,5,37.532,14.6198,33.84,19.3792,55.6848
+hashlimit,legit_loss_pct,5,0.0,0.0,0.0,0.0,0.0
+hashlimit,legit_rtt_avg,5,1.4968,0.2717,1.431,1.1594,1.8342
+hashlimit,drop_rate,0,,,,,
+hashlimit,cpu_mean,5,5.646,0.7357,5.67,4.7325,6.5595
+hashlimit,cpu_peak,5,33.794,11.3567,31.82,19.6928,47.8952

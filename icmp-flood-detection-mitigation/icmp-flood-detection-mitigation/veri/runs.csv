@@ -1,0 +1,16 @@
+experiment_id,condition,rep,capture,cpu,legit_ping,iptables_after,t_run_start,t_run_end
+none_rep1,none,1,pcap/none_rep1.pcap,veriler/none_rep1_cpu.txt,loglar/none_rep1_mesru.txt,veriler/none_rep1_ipt.txt,1796994470.887192200,1796994554.558898347
+none_rep2,none,2,pcap/none_rep2.pcap,veriler/none_rep2_cpu.txt,loglar/none_rep2_mesru.txt,veriler/none_rep2_ipt.txt,1796994554.611933925,1796994638.569784327
+none_rep3,none,3,pcap/none_rep3.pcap,veriler/none_rep3_cpu.txt,loglar/none_rep3_mesru.txt,veriler/none_rep3_ipt.txt,1796994638.626432040,1796994722.516844192
+none_rep4,none,4,pcap/none_rep4.pcap,veriler/none_rep4_cpu.txt,loglar/none_rep4_mesru.txt,veriler/none_rep4_ipt.txt,1796994722.562543403,1796994806.412084014
+none_rep5,none,5,pcap/none_rep5.pcap,veriler/none_rep5_cpu.txt,loglar/none_rep5_mesru.txt,veriler/none_rep5_ipt.txt,1796994806.463611315,1796994890.299082806
+global_rep1,global,1,pcap/global_rep1.pcap,veriler/global_rep1_cpu.txt,loglar/global_rep1_mesru.txt,veriler/global_rep1_ipt.txt,1796994890.408174634,1796994973.996008199
+global_rep2,global,2,pcap/global_rep2.pcap,veriler/global_rep2_cpu.txt,loglar/global_rep2_mesru.txt,veriler/global_rep2_ipt.txt,1796994974.095096604,1796995057.835934454
+global_rep3,global,3,pcap/global_rep3.pcap,veriler/global_rep3_cpu.txt,loglar/global_rep3_mesru.txt,veriler/global_rep3_ipt.txt,1796995057.951027736,1796995141.795946971
+global_rep4,global,4,pcap/global_rep4.pcap,veriler/global_rep4_cpu.txt,loglar/global_rep4_mesru.txt,veriler/global_rep4_ipt.txt,1796995141.917952512,1796995225.870849036
+global_rep5,global,5,pcap/global_rep5.pcap,veriler/global_rep5_cpu.txt,loglar/global_rep5_mesru.txt,veriler/global_rep5_ipt.txt,1796995225.989870039,1796995309.896375028
+hashlimit_rep1,hashlimit,1,pcap/hashlimit_rep1.pcap,veriler/hashlimit_rep1_cpu.txt,loglar/hashlimit_rep1_mesru.txt,veriler/hashlimit_rep1_ipt.txt,1796995310.026955589,1796995393.560018241
+hashlimit_rep2,hashlimit,2,pcap/hashlimit_rep2.pcap,veriler/hashlimit_rep2_cpu.txt,loglar/hashlimit_rep2_mesru.txt,veriler/hashlimit_rep2_ipt.txt,1796995393.644046862,1796995477.444389347
+hashlimit_rep3,hashlimit,3,pcap/hashlimit_rep3.pcap,veriler/hashlimit_rep3_cpu.txt,loglar/hashlimit_rep3_mesru.txt,veriler/hashlimit_rep3_ipt.txt,1796995477.547819729,1796995561.331906361
+hashlimit_rep4,hashlimit,4,pcap/hashlimit_rep4.pcap,veriler/hashlimit_rep4_cpu.txt,loglar/hashlimit_rep4_mesru.txt,veriler/hashlimit_rep4_ipt.txt,1796995561.469338161,1796995645.141564013
+hashlimit_rep5,hashlimit,5,pcap/hashlimit_rep5.pcap,veriler/hashlimit_rep5_cpu.txt,loglar/hashlimit_rep5_mesru.txt,veriler/hashlimit_rep5_ipt.txt,1796995645.283319442,1796995729.226609126

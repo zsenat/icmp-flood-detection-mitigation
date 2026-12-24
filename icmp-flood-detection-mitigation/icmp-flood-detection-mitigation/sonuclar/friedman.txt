@@ -1,0 +1,2 @@
+Friedman testi (yontemler arasi F1, eslestirilmis tekrarlar)
+{'statistic': np.float64(45.0), 'pvalue': np.float64(9.252702104537306e-10), 'kendall_w': np.float64(1.0), 'n': 15, 'k': 4}

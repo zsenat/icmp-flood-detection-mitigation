@@ -1,0 +1,5 @@
+method,params,metric,n,mean,sd,median,ci95_low,ci95_high
+fixed,T=50 pps,F1,15,0.9854,0.0086,0.9792,0.9806,0.9902
+movavg,"W=10, K=3*baseline_std (taban 10 pps)",F1,15,0.6461,0.0204,0.6389,0.6348,0.6573
+zscore,"W=10, Z=3; std=0 -> x>ortalama",F1,15,0.2125,0.0184,0.2182,0.2024,0.2227
+ewma,"lambda=0.3, L=3; UCL=mu0+L*sigma0*sqrt(l/(2-l))",F1,15,0.8388,0.0091,0.8364,0.8337,0.8438

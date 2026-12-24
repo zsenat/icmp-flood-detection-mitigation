@@ -1,0 +1,2 @@
+Chain INPUT (policy ACCEPT 5670 packets, 17142898 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
